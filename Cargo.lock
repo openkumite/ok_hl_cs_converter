@@ -189,7 +189,7 @@ dependencies = [
 [[package]]
 name = "ok_converter_common"
 version = "0.3.0"
-source = "git+https://github.com/openkumite/ok_converter_common?branch=main#da0edae4bc5250e3b93704973f1104d3388a575a"
+source = "git+https://github.com/openkumite/ok_converter_common?branch=main#380e2a42ddd8ba530a5fa1e1ed745863bbb584ff"
 dependencies = [
  "anyhow",
  "serde_json",
